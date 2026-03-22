@@ -1,0 +1,1173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HDS Marketing Strategy - Hire a Dental Surgery</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+  :root {
+    --navy: #0D1B2A;
+    --gold: #C9A84C;
+    --gold-light: #FDF6E3;
+    --light: #F5F5F0;
+    --white: #FFFFFF;
+    --dark: #1A1A1A;
+    --mid: #4A4A4A;
+    --border: #E0E0E0;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    background: var(--light);
+    color: var(--dark);
+    line-height: 1.6;
+  }
+
+  /* HERO */
+  .hero {
+    background: var(--navy);
+    padding: 80px 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--navy), var(--gold), var(--navy));
+  }
+  .hero-label {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 24px;
+  }
+  .hero h1 {
+    font-size: 42px;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 8px;
+  }
+  .hero h2 {
+    font-size: 20px;
+    font-weight: 300;
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 32px;
+  }
+  .hero-meta {
+    font-size: 14px;
+    color: rgba(255,255,255,0.5);
+  }
+
+  /* NAVIGATION */
+  .nav {
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    padding: 16px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .nav a {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--mid);
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    transition: all 0.2s;
+    white-space: nowrap;
+  }
+  .nav a:hover, .nav a.active {
+    background: var(--navy);
+    color: var(--gold);
+  }
+
+  /* MAIN CONTENT */
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  section {
+    padding: 60px 0;
+  }
+
+  .section-number {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 8px;
+  }
+
+  h3 {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 20px;
+  }
+
+  h4 {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 12px;
+    margin-top: 32px;
+  }
+
+  h5 {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 8px;
+    margin-top: 16px;
+  }
+
+  p {
+    font-size: 15px;
+    color: var(--mid);
+    margin-bottom: 16px;
+    line-height: 1.7;
+  }
+
+  ul {
+    margin-left: 20px;
+    margin-bottom: 16px;
+  }
+  ul li {
+    font-size: 15px;
+    color: var(--mid);
+    margin-bottom: 8px;
+    line-height: 1.7;
+  }
+
+  .divider {
+    height: 1px;
+    background: var(--border);
+    margin: 0;
+  }
+
+  /* CALLOUT */
+  .callout {
+    background: var(--gold-light);
+    border-left: 4px solid var(--gold);
+    padding: 20px 24px;
+    border-radius: 0 8px 8px 0;
+    margin: 24px 0;
+  }
+  .callout p {
+    color: var(--navy);
+    font-style: italic;
+    margin: 0;
+    font-size: 14px;
+  }
+  .callout ul {
+    margin-left: 20px;
+    margin-top: 12px;
+  }
+  .callout li {
+    font-size: 14px;
+    color: var(--navy);
+  }
+
+  /* TABLES */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 14px;
+  }
+  thead th {
+    background: var(--navy);
+    color: var(--gold);
+    font-weight: 600;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 12px 16px;
+    text-align: left;
+  }
+  tbody td {
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  tbody tr:hover {
+    background: rgba(201, 168, 76, 0.05);
+  }
+  .td-label {
+    font-weight: 600;
+    color: var(--navy);
+    min-width: 200px;
+  }
+
+  /* PERSONA CARDS */
+  .persona-grid {
+    display: grid;
+    gap: 24px;
+    margin: 24px 0;
+  }
+  .persona-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 24px;
+    border-left: 4px solid var(--gold);
+  }
+  .persona-card h5 {
+    color: var(--navy);
+    margin: 0 0 12px 0;
+    font-size: 16px;
+  }
+  .persona-card p {
+    font-size: 14px;
+    margin: 8px 0;
+  }
+  .persona-card ul {
+    margin: 8px 0 0 20px;
+    padding: 0;
+  }
+  .persona-card li {
+    font-size: 14px;
+    margin: 4px 0;
+  }
+
+  /* PILLAR CARDS */
+  .pillar-grid {
+    display: grid;
+    gap: 24px;
+    margin: 24px 0;
+  }
+  .pillar-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 24px;
+  }
+  .pillar-card h5 {
+    color: var(--gold);
+    margin: 0 0 12px 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  .pillar-card h4 {
+    margin: 0 0 12px 0;
+    font-size: 18px;
+  }
+  .pillar-card p {
+    font-size: 14px;
+    margin: 0 0 12px 0;
+  }
+  .pillar-card ul {
+    margin: 12px 0 0 20px;
+  }
+  .pillar-card li {
+    font-size: 14px;
+  }
+
+  /* FUNNEL DIAGRAM */
+  .funnel {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 24px;
+    margin: 24px 0;
+  }
+  .funnel-stage {
+    background: linear-gradient(90deg, var(--gold-light), var(--white));
+    border-left: 4px solid var(--gold);
+    padding: 16px;
+    margin: 12px 0;
+    border-radius: 4px;
+  }
+  .funnel-stage h6 {
+    color: var(--navy);
+    font-weight: 700;
+    font-size: 13px;
+    margin: 0 0 6px 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  .funnel-stage p {
+    margin: 0;
+    font-size: 14px;
+  }
+
+  /* ROADMAP TIMELINE */
+  .roadmap {
+    margin: 24px 0;
+  }
+  .roadmap-phase {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 16px;
+    border-left: 4px solid var(--gold);
+  }
+  .roadmap-phase h5 {
+    color: var(--navy);
+    margin: 0 0 8px 0;
+    font-size: 15px;
+  }
+  .roadmap-phase p {
+    font-size: 14px;
+    margin: 0;
+  }
+
+  /* METRICS BOXES */
+  .metrics-grid {
+    display: grid;
+    gap: 16px;
+    margin: 24px 0;
+  }
+  .metric-box {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px;
+  }
+  .metric-box h5 {
+    color: var(--navy);
+    margin: 0 0 6px 0;
+    font-size: 13px;
+  }
+  .metric-box ul {
+    margin: 8px 0 0 20px;
+  }
+  .metric-box li {
+    font-size: 13px;
+  }
+
+  .divider { break-after: avoid; }
+
+  @page {
+    size: A4;
+    margin: 10mm;
+  }
+
+  @media print {
+    body { background: white; }
+    .nav { display: none; }
+    .hero { padding: 40px 20px; margin: -10mm -10mm 0 -10mm; width: calc(100% + 20mm); }
+    .container { max-width: 100%; padding: 0; }
+    section { padding: 24px 0; background: none; box-shadow: none; }
+    .section-number { break-after: avoid; }
+    h3 { break-after: avoid; }
+    h4 { break-after: avoid; }
+    .persona-card { break-inside: avoid; }
+    .pillar-card { break-inside: avoid; }
+    .funnel-stage { break-inside: avoid; }
+    .roadmap-phase { break-inside: avoid; }
+    .metric-box { break-inside: avoid; }
+    .callout { break-inside: avoid; }
+    table { break-inside: auto; width: 100%; }
+    tr { break-inside: avoid; }
+    .td-label { min-width: 160px; }
+    .footer { margin: 0 -10mm; width: calc(100% + 20mm); }
+  }
+
+  /* FOOTER */
+  .footer {
+    background: var(--navy);
+    padding: 40px;
+    text-align: center;
+    margin-top: 60px;
+  }
+  .footer p {
+    color: rgba(255,255,255,0.4);
+    font-size: 13px;
+    margin: 4px 0;
+  }
+
+  @media (max-width: 640px) {
+    .hero { padding: 48px 24px; }
+    .hero h1 { font-size: 28px; }
+    .nav { padding: 12px 16px; }
+    h3 { font-size: 22px; }
+    h4 { font-size: 16px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-label">Strategic Blueprint</div>
+  <h1>HDS Marketing Strategy</h1>
+  <h2>Hire a Dental Surgery - Building the Future of Practice Independence</h2>
+  <div class="hero-meta">March 2026 · Confidential · Strategy Document</div>
+</div>
+
+<!-- NAV -->
+<div class="nav">
+  <a href="#discussion">Discussion</a>
+  <a href="#01">The Opportunity</a>
+  <a href="#02">Objectives</a>
+  <a href="#03">ICP</a>
+  <a href="#04">Positioning</a>
+  <a href="#05">Awareness Ladder</a>
+  <a href="#06">Content Pillars</a>
+  <a href="#07">Funnel</a>
+  <a href="#08">Systems</a>
+  <a href="#09">Wider Strategy</a>
+  <a href="#10">Prof. Yates</a>
+  <a href="#11">Platforms</a>
+  <a href="#12">Metrics</a>
+</div>
+
+<div class="container">
+
+<section id="intro">
+  <p><em>This is a full marketing strategy overview on how Faheem and Team Opacity believes HDS can best position itself and grow in the next 3-6 months, and beyond. Note, some of what has been included in this document is beyond the scope of the services provided by Opacity, and is Team HDS' responsibility to execute (e.g. fulfilment changes, events and courses organisation, WhatsApp group/community management).</em></p>
+</section>
+
+<!-- DISCUSSION / ASSUMPTIONS -->
+<section id="discussion">
+  <h3>Discussion</h3>
+
+  <p>This strategy document has been written with the following assumptions and notes in mind. These should be revisited as the engagement progresses.</p>
+
+  <div class="callout">
+    <p><strong>Key Assumptions:</strong></p>
+    <ul>
+      <li>Membership sign-ups are framed here assuming the membership has already been expanded to include other benefits that make it valuable beyond just room hire access.</li>
+      <li>The "quiz" mentioned throughout this document refers to a series of questions that will be asked to leads at various touchpoints in order to qualify and categorise them for future marketing and sales efforts. It is not necessarily a single standalone quiz, but a qualifying mechanism woven into the funnel.</li>
+    </ul>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- 01: THE OPPORTUNITY -->
+<section id="01">
+  <div class="section-number">01</div>
+  <h3>The Opportunity</h3>
+
+  <h4>What HDS Is</h4>
+  <p>Hire a Dental Surgery (HDS) is a practice-independence platform. It offers furnished dental surgery spaces - initially at Hale Court in Manchester - that independent dentists can hire by the day at £550/full day or £300/half day, plus a £99/year membership. Dentists keep 100% of patient revenue. No loans. No practice ownership overhead. No partnership percentages lost to practice owners.</p>
+
+  <p>It's a modern alternative to traditional associateship (where practice owners take a cut) or practice ownership itself (which requires capital investment, loans, and management responsibility).</p>
+
+  <h4>Why Now</h4>
+  <p>The dental profession is undergoing a fundamental shift. Experienced dentists - particularly those with specialty or special interest skills - are increasingly rejecting traditional models. They want:</p>
+  <ul>
+    <li>Autonomy to work when and where they choose</li>
+    <li>To keep 100% of their earnings</li>
+    <li>To avoid capital-heavy practice ownership</li>
+    <li>Access to premium facilities without the management burden</li>
+  </ul>
+
+  <p>HDS enters the market with a different model - lower entry costs, flexible day-hire rather than room subscriptions, and a founder (Nasser) who understands both practice ownership and the desire for independence.</p>
+
+  <h4>The Market Gap</h4>
+  <p>Existing competitors focus on:</p>
+  <ul>
+    <li>Premium room subscriptions (monthly/annual commitments)</li>
+    <li>Trying to help people cope with the challenges of traditional models rather than providing a better alternative</li>
+    <li>Complex membership models</li>
+  </ul>
+
+  <p>HDS's gap: a simple, low-friction entry point (£99/year + daily hire) paired with elite facilities (Hale Court), zero-commitment flexibility, and founder-led positioning that speaks directly to the ICP.</p>
+
+  <h4>Current State</h4>
+  <p>HDS launches with:</p>
+  <ul>
+    <li>0 member dentists (expecting 1-2 through Nasser and Prof. Riaz Yar's network)</li>
+    <li>~40 Instagram followers</li>
+    <li>No strategic content engine (current provider posts 12 reels/month with no strategic direction)</li>
+    <li>Nasser's online personal brand dormant</li>
+    <li>A clear vision, a premium facility, and founder credibility - but minimal marketing momentum</li>
+  </ul>
+
+  <p>The first 2 members validate the model. The next wave comes from strategic marketing.</p>
+
+</section>
+
+<div class="divider"></div>
+
+<!-- 02: BUSINESS OBJECTIVES -->
+<section id="02">
+  <div class="section-number">02</div>
+  <h3>Business Objectives</h3>
+
+  <p>Marketing must achieve the following, in priority order:</p>
+
+  <h4>1. Generate Qualified Dentist Leads</h4>
+  <p>Build a pipeline of dentists who match the ICP (FD+10, >£2K/day, high-confidence specialists). Quantity is secondary to quality - a handful of highly qualified leads converts faster than dozens of lukewarm ones.</p>
+
+  <h4>2. Establish HDS as the Authority on Practice Independence</h4>
+  <p>Position Hire a Dental Surgery and Nasser Syed as the go-to brand for dentists exploring independence. This authority drives word-of-mouth and premium positioning (which justifies the room hire cost relative to alternatives).</p>
+
+  <h4>3. Accelerate Membership Sign-Ups</h4>
+  <p>Convert leads into members. Measure success by: quiz completions → tour bookings → membership conversions → active room hires.</p>
+
+  <h4>4. Build a Community Moat</h4>
+  <p>Early members become advocates and referral sources. Content and events create a sense of belonging to an elite, forward-thinking group. This drives retention and unlocks organic growth.</p>
+
+  <h4>5. Support Dentist Patient Acquisition (Month 3+)</h4>
+  <p>Once dentists are members, they face the retention challenge: they need patients to sustain the economics. By month 3, the platform will begin supporting member dentists in building their own patient bases - through Search The Dentist and its marketing services for dentists, and eventually through the community and member network.</p>
+
+  <h4>6. Establish Multi-Location Expansion Capability</h4>
+  <p>Build the brand and systems such that HDS can expand to new locations (London, Birmingham, etc.) without rebuilding the marketing from scratch. The brand, content, and funnel scale across geographies.</p>
+
+</section>
+
+<div class="divider"></div>
+
+<!-- 03: ICP -->
+<section id="03">
+  <div class="section-number">03</div>
+  <h3>Who HDS Is Speaking To</h3>
+
+  <h4>Primary ICP: The Ready Independent</h4>
+  <p>Dentist profile:</p>
+  <ul>
+    <li><strong>Experience:</strong> Usually FD+10 (10+ years post-foundation training)</li>
+    <li><strong>Income:</strong> £2,000+ gross per day</li>
+    <li><strong>Specialty:</strong> High-skill specialty or special interest (implants, orthodontics, aesthetic dentistry, etc.)</li>
+    <li><strong>Confidence:</strong> High. Clinically confident and able to work independently without the safety net of a senior clinician or established practice structure behind them. Knows how to run a profitable day. Not risk-averse.</li>
+    <li><strong>Mindset:</strong> Actively exploring independence. Frustrated with associateship percentages. Wary of practice ownership capital and overhead.</li>
+    <li><strong>Marketing Savvy:</strong> Understands the value of their personal brand. May already have some social presence or professional network.</li>
+  </ul>
+
+  <p>This dentist sees HDS and immediately thinks: "Yes. This is exactly what I've been looking for."</p>
+
+  <h4>Secondary ICP: The Ambitious Associate</h4>
+  <p>Dentist profile:</p>
+  <ul>
+    <li><strong>Experience:</strong> FD+5 to FD+10</li>
+    <li><strong>Income:</strong> £1,500-£2,000 gross per day</li>
+    <li><strong>Specialty:</strong> Developing specialty or special interest (on the path to high-value work)</li>
+    <li><strong>Confidence:</strong> Medium-high. Proven performer but hasn't yet proven themselves as an independent operator.</li>
+    <li><strong>Mindset:</strong> Exploring independence as a medium-term goal. Sees HDS as a testing ground or stepping stone.</li>
+  </ul>
+
+  <p>This dentist sees HDS as: "A way to test independence with low risk. I can trial-run my own practice."</p>
+
+  <h4>Why These Profiles Matter</h4>
+  <p>The ICP is financially qualified, emotionally motivated, and aligned with HDS's core positioning. They're not price-sensitive (£550/day is reasonable at their income level). They're looking for ease and independence, not cost-cutting. Content that resonates with them will stand out sharply from generic dental marketing.</p>
+
+</section>
+
+<div class="divider"></div>
+
+<!-- 04: POSITIONING -->
+<section id="04">
+  <div class="section-number">04</div>
+  <h3>Core Message & Competitive Positioning</h3>
+
+  <h4>The Core Message</h4>
+  <p><em>"A flexible, modern alternative to traditional dentistry. Dental surgery spaces for dentists ready to do things differently."</em></p>
+
+  <p>Unpack this:</p>
+  <ul>
+    <li><strong>Flexible:</strong> You choose when you work. Daily booking, no long-term commitment.</li>
+    <li><strong>Modern:</strong> Tech-enabled, easy, frictionless. Not the old-school dentistry model.</li>
+    <li><strong>Alternative:</strong> Not an associateship. Not practice ownership. A third way.</li>
+    <li><strong>Ready to do things differently:</strong> For dentists with agency and ambition. Elite positioning.</li>
+  </ul>
+
+  <h4>Competitive Positioning</h4>
+  <p>HDS sits between traditional associateship and practice ownership:</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Dimension</th>
+        <th>Traditional Associateship</th>
+        <th>HDS (Day Hire)</th>
+        <th>Practice Ownership</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="td-label">Entry Cost</td>
+        <td>£0 (employer provides)</td>
+        <td>£99/year</td>
+        <td>£100K-£300K+ (loan required)</td>
+      </tr>
+      <tr>
+        <td class="td-label">Revenue Share</td>
+        <td>40-70% (30-60% to owner)</td>
+        <td>100%</td>
+        <td>100% (after overheads)</td>
+      </tr>
+      <tr>
+        <td class="td-label">Commitment</td>
+        <td>Contract-locked (usually)</td>
+        <td>Daily</td>
+        <td>Lifetime</td>
+      </tr>
+      <tr>
+        <td class="td-label">Control</td>
+        <td>Owner-set hours, pricing, protocols</td>
+        <td>Full control, day-to-day</td>
+        <td>Full control</td>
+      </tr>
+      <tr>
+        <td class="td-label">Management Burden</td>
+        <td>Minimal</td>
+        <td>None</td>
+        <td>Significant (staff, finances, compliance)</td>
+      </tr>
+      <tr>
+        <td class="td-label">Flexibility</td>
+        <td>Low</td>
+        <td>Very High</td>
+        <td>Medium</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>HDS's positioning: "Get the freedom of ownership without the risk or overhead."</p>
+
+</section>
+
+<div class="divider"></div>
+
+<!-- 05: AWARENESS LADDER -->
+<section id="05">
+  <div class="section-number">05</div>
+  <h3>The Five Stages of Awareness</h3>
+
+  <p>Not all dentists in the ICP are at the same stage of readiness. The content strategy accounts for all five awareness levels.</p>
+
+  <h4>Stage 1: Unaware</h4>
+  <p><em>Dentist thinks:</em> "I'm in a practice or an associateship. I'm not actively looking for alternatives."</p>
+  <p><em>Marketing Goal:</em> Surface the idea. Show that alternatives to their current model exist.</p>
+  <p><em>Content Type:</em> Awareness-building reels. Nasser's vision. The problems with traditional associateship (financial drain, loss of freedom, practice owner percentages).</p>
+  <p><em>Example Content:</em> "What percentage of your gross revenue goes to the practice owner?"</p>
+
+  <h4>Stage 2: Problem-Aware</h4>
+  <p><em>Dentist thinks:</em> "I'm frustrated with associateship problems, but practice ownership isn't for me."</p>
+  <p><em>Marketing Goal:</em> Validate frustration, show they're not alone, show that there's an alternative (practice independence).</p>
+  <p><em>Content Type:</em> Doubling down on pain points. Introducing practice independence as a way of solving those pain points while achieving the freedom, autonomy, and financial upside that dentists desire.</p>
+  <p><em>Example Content:</em> "Many dentists are being hit with horrible associate splits, and those dentists can only solve that once they achieve practice independence and keep 100% of their gross."</p>
+
+  <h4>Stage 3: Solution-Aware</h4>
+  <p><em>Dentist thinks:</em> "I know I want independence. But what are my options?"</p>
+  <p><em>Marketing Goal:</em> Position HDS as the obvious solution relative to alternatives (practice ownership, squat practice, remote models).</p>
+  <p><em>Content Type:</em> Positioning and comparison content. Why HDS > traditional ownership. Why flexibility matters.</p>
+  <p><em>Example Content:</em> "Three ways to go independent. (Spoiler: HDS is the path with zero capital risk.)"</p>
+
+  <h4>Stage 4: HDS-Aware</h4>
+  <p><em>Dentist thinks:</em> "HDS looks interesting. But is it really for me? What's the day-to-day like?"</p>
+  <p><em>Marketing Goal:</em> Build credibility and reduce friction. Show what HDS looks like in practice. Surface social proof.</p>
+  <p><em>Content Type:</em> Operational transparency. Behind-the-scenes of Hale Court. Early member case studies and testimonials. Nasser's vision in depth.</p>
+  <p><em>Example Content:</em> "A day at Hale Court with Dr. X: how she runs 4 patients, keeps £1,600, and sets her own schedule..."</p>
+
+  <h4>Stage 5: Most Aware / Ready to Convert</h4>
+  <p><em>Dentist thinks:</em> "I'm ready. I just need the next step."</p>
+  <p><em>Marketing Goal:</em> Remove barriers to action. Make it frictionless to book a tour, ask questions, or sign up.</p>
+  <p><em>Content Type:</em> Call-to-action, booking flows, tour invitations, objection-handling FAQ.</p>
+  <p><em>Example Content:</em> Direct tour bookings. Email sequences after quiz completion. Post-tour conversion emails.</p>
+
+</section>
+
+<div class="divider"></div>
+
+<!-- 06: CONTENT PILLARS -->
+<section id="06">
+  <div class="section-number">06</div>
+  <h3>Content Strategy & Pillars</h3>
+
+  <p>All content (months 1-2, before Prof. Yates joins at month 3) maps to three strategic pillars. This creates a consistent, coherent narrative rather than random posts.</p>
+
+  <div class="pillar-grid">
+    <!-- PILLAR 1 -->
+    <div class="pillar-card">
+      <h5>Pillar 1: Top of Funnel</h5>
+      <h4>Founder-Led Storytelling & ICP Relevance</h4>
+      <p>Content anchored in Nasser's vision for practice independence. The "why" behind HDS. What problem does it solve? Why now?</p>
+
+      <p><strong>Key Themes:</strong></p>
+      <ul>
+        <li>Nasser's journey: why he built HDS</li>
+        <li>The broken model of traditional associateship</li>
+        <li>The hidden cost of practice ownership</li>
+        <li>The future of dentistry (independence, flexibility, community)</li>
+        <li>What it means to "do things differently"</li>
+      </ul>
+
+      <p><strong>Tone:</strong> Visionary, relatable, founder-forward. Not clinical - aspirational.</p>
+
+      <p><strong>Distribution:</strong> 5-6 reels/month (about 1/3 of 15)</p>
+
+      <p><strong>Example Content Ideas:</strong></p>
+      <ul>
+        <li>"Why I built HDS: the problem I couldn't unsee..."</li>
+        <li>"The real cost of staying in a practice (spoiler: it's not just your salary)"</li>
+        <li>"What independence actually means"</li>
+        <li>"To the dentist thinking about leaving their practice..."</li>
+        <li>"This is not your dentistry father's model"</li>
+      </ul>
+    </div>
+
+    <!-- PILLAR 2 -->
+    <div class="pillar-card">
+      <h5>Pillar 2: Middle of Funnel</h5>
+      <h4>Pain Points & Positioning</h4>
+      <p>Content that speaks directly to the financial and emotional pain of the current model, and positions HDS as the antidote.</p>
+
+      <p><strong>Key Themes:</strong></p>
+      <ul>
+        <li>The financial drain of associateship</li>
+        <li>How much revenue you actually keep at £550/day HDS vs. a practice</li>
+        <li>Freedom and flexibility (time, location, how many patients)</li>
+        <li>The economics: £2K patient value = £1,450 to you (if at HDS)</li>
+        <li>Common concerns addressed naturally: patient acquisition, support, risk</li>
+      </ul>
+
+      <p><strong>Tone:</strong> Educational, direct, data-driven. Speaking to logical and emotional motivations.</p>
+
+      <p><strong>Distribution:</strong> 5-6 reels/month (about 1/3 of 15)</p>
+
+      <p><strong>Example Content Ideas:</strong></p>
+      <ul>
+        <li>"What 40% of your gross revenue kept means for your career"</li>
+        <li>"The HDS model vs. a practice owner: a real financial breakdown"</li>
+        <li>"How to calculate your true take-home at HDS"</li>
+        <li>"You don't need practice ownership to have autonomy"</li>
+        <li>"Patient acquisition at HDS: here's how we're solving it"</li>
+      </ul>
+    </div>
+
+    <!-- PILLAR 3 -->
+    <div class="pillar-card">
+      <h5>Pillar 3: Bottom of Funnel</h5>
+      <h4>Social Proof & Operational Transparency</h4>
+      <p>Content that builds credibility and reduces friction. Behind-the-scenes at Hale Court. Early member experiences. How it actually works.</p>
+
+      <p><strong>Key Themes:</strong></p>
+      <ul>
+        <li>What Hale Court looks like: facility tour, equipment, setup</li>
+        <li>Day-in-the-life of an HDS member</li>
+        <li>Member testimonials and case studies</li>
+        <li>How the booking and operations work</li>
+        <li>Prof. Riaz and Prof. Yates' involvement (clinical credibility)</li>
+        <li>Events, courses, and community building</li>
+      </ul>
+
+      <p><strong>Tone:</strong> Transparent, aspirational, community-focused. Showing, not telling.</p>
+
+      <p><strong>Distribution:</strong> 4-5 reels/month (about 1/3 of 15, varies based on member availability)</p>
+
+      <p><strong>Example Content Ideas:</strong></p>
+      <ul>
+        <li>"A tour of Hale Court: what you get for £550/day"</li>
+        <li>"Meet Dr. X: her first 3 weeks as an HDS member"</li>
+        <li>"Behind the scenes: how the booking system actually works"</li>
+        <li>"Why our first 4 members chose HDS (in their own words)"</li>
+        <li>"The HDS community: meeting your future colleagues"</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="callout">
+    <p><strong>Content Volume (Months 1-2):</strong> 15 reels per month. Split approximately 1/3 / 1/3 / 1/3 across the three pillars, with month 1 leaning slightly more toward Pillar 1 (Nasser visibility) while Hale Court footage and early member stories ramp up in month 2.</p>
+  </div>
+
+  <h4>Content Excellence Standards</h4>
+  <p>All content must be:</p>
+  <ul>
+    <li><strong>High-production quality:</strong> Properly lit, shot, and edited. Stands out against generic dental content.</li>
+    <li><strong>Hook-driven:</strong> First 3 seconds stop the scroll. No weak intros.</li>
+    <li><strong>ICP-targeted:</strong> Speaks directly to our ICP, dentists who want to be practice independent.</li>
+    <li><strong>Call-to-action clear:</strong> CTAs to the quiz, DM, lead magnets to move ICP through the funnel.</li>
+    <li><strong>Data-informed:</strong> Hooks and angles are refined monthly based on reach, engagement, saves, and shares.</li>
+  </ul>
+
+</section>
+
+<div class="divider"></div>
+
+<!-- FUNNEL ARCHITECTURE -->
+<section id="07">
+  <div class="section-number">07</div>
+  <h3>Funnel Architecture</h3>
+
+  <p>Marketing drives a five-stage funnel from awareness to retention:</p>
+
+  <div class="funnel">
+    <div class="funnel-stage">
+      <h6>Stage 1: Awareness</h6>
+      <p><strong>Mechanism:</strong> Instagram content (15 reels/month) + organic reach + word-of-mouth from early members.</p>
+      <p><strong>Goal:</strong> Reach experienced dentists at all awareness stages (Unaware through Most Aware).</p>
+      <p><strong>Success Metric:</strong> Follower growth, reel reach, saves/shares (high-intent engagement signals).</p>
+    </div>
+
+    <div class="funnel-stage">
+      <h6>Stage 2: Interest & Lead Capture</h6>
+      <p><strong>Mechanism:</strong> Practice Independence Quiz (lead magnet). Call-to-action in every reel. Bio link to quiz. DMs answered by Chez.</p>
+      <p><strong>Goal:</strong> Convert viewers into captured leads. Quiz also segments dentists by readiness and ICP fit.</p>
+      <p><strong>Success Metric:</strong> Quiz completions.</p>
+    </div>
+
+    <div class="funnel-stage">
+      <h6>Stage 3: Nurture</h6>
+      <p><strong>Mechanism:</strong> Email sequences (triggered by quiz). HDS newsletter (monthly). Ongoing Instagram content. Pre-consultation video assets (email-delivered).</p>
+      <p><strong>Goal:</strong> Educate leads, build credibility, and drive toward consultation/tour booking.</p>
+      <p><strong>Success Metric:</strong> Email open/click rates. Progression from "New Lead" to "Engaged" in HubSpot. Time from lead capture to tour booking.</p>
+    </div>
+
+    <div class="funnel-stage">
+      <h6>Stage 4: Consideration & Conversion</h6>
+      <p><strong>Mechanism:</strong> Tour booking at Hale Court. Pre-consultation videos. Post-consultation email sequences. Direct conversation with Chez or Nasser.</p>
+      <p><strong>Goal:</strong> Move lead to decision. Remove final friction. Make membership sign-up frictionless.</p>
+      <p><strong>Success Metric:</strong> Tour bookings. Tour-to-membership conversion rate. Membership sign-ups.</p>
+    </div>
+
+    <div class="funnel-stage">
+      <h6>Stage 5: Retention & Advocacy (beyond scope of marketing)</h6>
+      <p><strong>Mechanism:</strong> Member-only community (WhatsApp). Events. Newsletter. Member referral network. Support for patient acquisition (Search The Dentist, later community).</p>
+      <p><strong>Goal:</strong> Retain members, support their success, unlock referrals and word-of-mouth.</p>
+      <p><strong>Success Metric:</strong> Member retention (low churn). Room hire frequency. Referral rate. Member satisfaction.</p>
+    </div>
+  </div>
+
+  <h4>The Quiz as Strategic Centrepiece</h4>
+  <p>The "Practice Independence Quiz" is the linchpin of the funnel. It:</p>
+
+  <ul>
+    <li><strong>Captures the lead:</strong> Email address into HubSpot.</li>
+    <li><strong>Segments the lead:</strong> Quiz scoring identifies their readiness stage and ICP fit (income, experience, specialty, independence intent).</li>
+    <li><strong>Educates the lead:</strong> Questions themselves are educational. "What's your current gross revenue?" prompts self-reflection. "What % does your practice owner take?" highlights pain.</li>
+    <li><strong>Conditional lead routing:</strong> Post-quiz routing of leads tailored to their answers. Check out our affiliated courses (if unqualified) vs book a consultation (if qualified).</li>
+    <li><strong>Feeds nurture:</strong> Quiz result determines which email sequence they enter.</li>
+  </ul>
+
+  <p><strong>Quiz Results (Example Segmentation):</strong></p>
+  <ul>
+    <li><strong>Score 80+:</strong> "Ready Independent." Immediate tour invitation. Nurture sequence focused on booking.</li>
+    <li><strong>Score 60-79:</strong> "Ambitious Associate." Education-focused. Nurture shows path to independence. More content on patient acquisition and financial modelling.</li>
+    <li><strong>Score 40-59:</strong> "Considering Independence." General nurture. Newsletter + educational sequences. Invite to events.</li>
+    <li><strong>Score &lt;40:</strong> "Not Yet Ready." Added to newsletter with longer nurture cycle. Seasonal re-engagement attempts.</li>
+  </ul>
+
+</section>
+
+<div class="divider"></div>
+
+<!-- MARKETING SYSTEMS & INFRASTRUCTURE -->
+<section id="08">
+  <div class="section-number">08</div>
+  <h3>Marketing Systems & Infrastructure</h3>
+
+  <p>The funnel relies on integrated systems built in month 1 and maintained/evolved ongoing.</p>
+
+  <h4>Core Systems (Month 1 Setup)</h4>
+
+  <h5>1. Lead Capture & CRM (HubSpot)</h5>
+  <ul>
+    <li><strong>Quiz Landing Page:</strong> Conversion-optimised page hosting the Practice Independence Quiz. Designed and built in month 1.</li>
+    <li><strong>Quiz Tool:</strong> Typeform or HubSpot embedded. Responses feed directly to HubSpot as new contacts.</li>
+    <li><strong>Pipeline Configuration:</strong> Stages defined: New Lead → Quiz Completed → Engaged → Enquiry/DM → Consultation Booked → Tour/Trial → Membership Signed → Active Member.</li>
+    <li><strong>Lead Scoring:</strong> Auto-scoring based on quiz answers (income, experience, specialty, intent) and email/content engagement.</li>
+    <li><strong>Contact Properties:</strong> Custom fields: specialty, years post-FD, gross per day, independence readiness, content source, event attendance, tour date, membership status.</li>
+  </ul>
+
+  <h5>2. Email Marketing (HubSpot)</h5>
+  <ul>
+    <li><strong>Welcome Sequence (5 emails):</strong> Triggered by quiz completion. Introduces HDS, educates on the model, builds credibility, drives toward tour booking. Month 1 deliverable.</li>
+    <li><strong>Monthly Newsletter:</strong> Template built in month 1. Content repurposed from top-performing reels, event recaps, case studies, industry insights. Recurring from month 4.</li>
+    <li><strong>Ongoing Nurture Sequences:</strong> For leads stalled in the pipeline. Event invitations. Educational content. Win-back campaigns.</li>
+    <li><strong>Automated Confirmations & Reminders:</strong> Tour booking confirmation → what to expect → directions → reminder email day-before.</li>
+  </ul>
+
+  <h5>3. Content Performance Dashboard</h5>
+  <ul>
+    <li><strong>Reel Metrics:</strong> Reach, engagement rate, saves, shares, link clicks, DMs by post.</li>
+    <li><strong>Funnel Metrics:</strong> Quiz completions, email open/click rates, tour bookings, membership conversions.</li>
+    <li><strong>Lead Source Attribution:</strong> Which content/channel drove which conversions (refined over time).</li>
+    <li><strong>Monthly Reporting:</strong> Presented in strategy calls. Insights drive content iteration.</li>
+  </ul>
+
+</section>
+
+<div class="divider"></div>
+
+<!-- WIDER STRATEGY -->
+<section id="09">
+  <div class="section-number">09</div>
+  <h3>The Wider Strategy: Industry Positioning, Events & Courses</h3>
+
+  <p>Beyond social media content, HDS builds authority and community through events, courses, and industry positioning.</p>
+
+  <h4>Events & Courses (Month 3 onwards)</h4>
+  <p>HDS may host (or collaborate on) events and courses in the future. These serve multiple strategic purposes:</p>
+
+  <ul>
+    <li><strong>Lead Generation:</strong> Events attract dentists curious about independence. Registration forms capture leads into the HubSpot pipeline.</li>
+    <li><strong>Authority Building:</strong> Positioning HDS and Nasser as thought leaders in the practice independence space.</li>
+    <li><strong>Community Creation:</strong> Early events create connections between members and prospects. Peer networks are sticky.</li>
+    <li><strong>Content Opportunities:</strong> Event footage, highlights, and member testimonials become content assets repurposed into reels, emails, and newsletters.</li>
+  </ul>
+
+  <p><strong>Example Event Types:</strong></p>
+  <ul>
+    <li><em>Clinical masterclasses:</em> Prof. Yates or specialist members teach advanced techniques. Attracts high-skill dentists.</li>
+    <li><em>Business & Independence Workshops:</em> Marketing, patient acquisition, financial planning for independent dentists.</li>
+    <li><em>Networking dinners:</em> Members-only. Build cohort and peer mentorship.</li>
+    <li><em>Courses:</em> Repeat quarterly. Lead generation.</li>
+  </ul>
+
+  <h4>Industry Positioning & Thought Leadership</h4>
+  <p>Beyond Hale Court, HDS becomes the voice of practice independence:</p>
+
+  <ul>
+    <li><strong>LinkedIn presence:</strong> Nasser and team position HDS as thought leaders. Longer-form content on the state of dentistry, independence trends, case studies.</li>
+    <li><strong>Media & Podcast Appearances:</strong> Nasser interviewed on dental podcasts, written features in trade publications (DDU, BDA, etc.).</li>
+    <li><strong>Network Amplification:</strong> Prof. Riaz Yar and Prof. Yates' networks amplify HDS's message across academia and the profession.</li>
+    <li><strong>Referral Programme:</strong> As membership grows, early members refer others (incentivised or organic). Referral becomes the dominant acquisition channel.</li>
+  </ul>
+
+  <h4>Community Building Moat</h4>
+  <p>The long-term stickiness comes from community, not just the physical space:</p>
+
+  <ul>
+    <li><strong>Member-only WhatsApp group:</strong> Private space for members to share advice, patient acquisition tactics, referrals, support.</li>
+    <li><strong>Member directory:</strong> Every member has a profile on HDS website. Specialties, interests, testimonials. Helps other members understand the community.</li>
+    <li><strong>Referral network:</strong> Members refer patients to each other. Internal referral system.</li>
+    <li><strong>Events & socials (ongoing):</strong> Regular member gatherings build relationships and retention.</li>
+  </ul>
+
+</section>
+
+<div class="divider"></div>
+
+<!-- PROF YATES LAYER -->
+<section id="10">
+  <div class="section-number">10</div>
+  <h3>The Prof. Yates Layer (Macro Overview)</h3>
+
+  <p><strong>IMPORTANT NOTE:</strong> Prof. Julian Yates' personal brand work is a completely separate strategy document and engagement. This section notes how it fits into the HDS master strategy at a macro level only. The detailed content pillars, patient ICP, and content mix for Prof. Yates are documented separately and "slot into" this strategy.</p>
+
+  <h4>What Prof. Yates Adds at Month 3</h4>
+  <p>Prof. Yates joins the initiative in month 3. His role is threefold:</p>
+
+  <h5>1. Clinical Authority for HDS</h5>
+  <p>Prof. Yates' presence at Hale Court as an overseeing clinician lends credibility to the model. He validates the facility, mentors procedures, and provides clinical oversight. This reassures prospects about the "support and protocols" objection.</p>
+
+  <p>Content: Behind-the-scenes with Prof. Yates. How he performs/supervises procedures. His endorsement of HDS as a model for practice independence.</p>
+
+  <h5>2. Personal Brand as Patient Acquisition Engine</h5>
+  <p>Prof. Yates' personal brand (separate content stream, separate page) builds authority in his specialty area. This authority attracts patients to his own practice - and eventually, HDS members can leverage similar strategies for their own patient acquisition.</p>
+
+  <p>Macro connection: The personal brand strategy proves the Search The Dentist marketing service. It validates patient acquisition as solvable - which is the retention blocker for HDS members.</p>
+
+  <h5>3. Events & Course Delivery</h5>
+  <p>Prof. Yates leads masterclasses and advanced workshops at Hale Court. These are lead generation events (attract dentists) and authority events (position HDS as elite).</p>
+
+  <p>Example: "Advanced Implant Placement with Prof. Julian Yates." Drives registration to HubSpot. Event content becomes reel material.</p>
+
+  <h4>How Prof. Yates Integrates with HDS Content</h4>
+  <p>At month 3, the content strategy expands:</p>
+
+  <ul>
+    <li><strong>HDS page (15 reels/month):</strong> Continues the three pillars, now with clinical credibility reinforced by Prof. Yates' association.</li>
+    <li><strong>Prof. Yates page (15 reels/month):</strong> Separate strategy, focused on his specialty and personal brand. NOT directly promoting HDS, but reinforcing clinical authority and demonstrating the patient acquisition model.</li>
+    <li><strong>Cross-pollination:</strong> Prof. Yates mentions HDS. HDS reels feature Prof. Yates. But kept distinct so his page builds its own audience.</li>
+  </ul>
+
+  <h4>The Wider Strategic Context</h4>
+  <p>Prof. Yates is not just content. He is validation of a bigger vision: that HDS members can build thriving independent practices through personal brand, content, and clinical authority. His success demonstrates the model that every future HDS member dentist can follow, and his presence elevates the credibility of the entire HDS ecosystem.</p>
+
+  <div class="callout">
+    <p><strong>Separation of Concerns:</strong> The Prof. Yates strategy document will be comprehensive and detailed. This document notes only the macro connection.</p>
+  </div>
+
+</section>
+
+<div class="divider"></div>
+
+<!-- 11: PLATFORM STRATEGY -->
+<section id="11">
+  <div class="section-number">11</div>
+  <h3>Platform Strategy</h3>
+
+  <h4>Primary Platform: Instagram (HDS Page)</h4>
+  <p>All 15 reels/month post to HDS Instagram. This is the primary awareness and content engine.</p>
+
+  <ul>
+    <li><strong>Account Name:</strong> @hireasurgery (or @hdsdental - confirm branding)</li>
+    <li><strong>Example Bio:</strong> "Become your own boss. Become Practice Independent."</li>
+    <li><strong>Content:</strong> Reels (primarily), occasional carousel posts (case studies), Stories (behind-the-scenes).</li>
+    <li><strong>Posting Schedule:</strong> 3-4x per week (15 reels spread across the month for algorithm consistency).</li>
+    <li><strong>Community Engagement:</strong> Respond to DMs and comments within 24 hours. Chez or TYD Nexus manages day-to-day.</li>
+  </ul>
+
+  <h4>Secondary Platform: Nasser's Personal Instagram</h4>
+  <p>Nasser's personal page is reactivated gradually (not aggressive). Used selectively for:</p>
+
+  <ul>
+    <li><strong>Founder story:</strong> Why Nasser built HDS. His vision.</li>
+    <li><strong>Behind-the-scenes:</strong> Nasser at Hale Court, with early members, at events.</li>
+    <li><strong>Cross-promotion:</strong> Occasional reels from HDS page shared to his story with commentary or endorsement.</li>
+  </ul>
+
+  <h4>Future Platforms (Phase-Dependent)</h4>
+
+  <h5>LinkedIn</h5>
+  <p>Longer-form content for industry positioning. Nasser + team post thought leadership on practice independence, industry trends, business strategy.</p>
+  <ul>
+    <li>Articles on the state of dentistry and practice models</li>
+    <li>Case studies of HDS members (with permission)</li>
+    <li>Industry insights and predictions</li>
+    <li>Target audience: Dentists on LinkedIn who are part of ICPs</li>
+  </ul>
+
+  <h5>Facebook Group (if demand merits)</h5>
+  <p>Private community space for prospects and members. Discussion, peer support, referral network. Not primary acquisition, but retention and community.</p>
+
+  <h4>Email as Platform</h4>
+  <p>Email (via HubSpot) is the most valuable platform for conversion and retention:</p>
+
+  <ul>
+    <li><strong>Welcome sequences:</strong> 5-part triggered series post-quiz.</li>
+    <li><strong>Newsletter:</strong> Monthly, recurring. Best for deep communication and case studies.</li>
+    <li><strong>Automation:</strong> Tour confirmations, reminders, objection-handling sequences.</li>
+    <li><strong>Segmentation:</strong> Different sends based on readiness score, specialty, engagement level.</li>
+  </ul>
+
+  <h4>Landing Pages & Web Properties</h4>
+  <ul>
+    <li><strong>Main HDS Website:</strong> Exists, but not optimised for lead generation. Considered part of "wider website," not primary conversion asset.</li>
+    <li><strong>Dedicated Quiz Landing Page:</strong> Month 1 deliverable. Conversion-optimised. Clear value prop. CTA is the quiz.</li>
+    <li><strong>Bio Link / Link-in-Bio Page:</strong> Central hub from Instagram bio. Routes to quiz, booking, events, newsletter signup, HDS main site.</li>
+    <li><strong>Event Landing Pages:</strong> Per event/course (month 3+). Registration → HubSpot.</li>
+  </ul>
+
+</section>
+
+<div class="divider"></div>
+
+<!-- SUCCESS METRICS -->
+<section id="12">
+  <div class="section-number">12</div>
+  <h3>Success Metrics</h3>
+
+  <p>Three categories of metrics track marketing effectiveness: brand metrics, systems/funnel metrics, and business metrics. Note: specific numerical targets will be set once we have baseline data from months 1-2. The metrics below define what we measure, not what we expect.</p>
+
+  <div class="metrics-grid">
+    <div class="metric-box">
+      <h5>Brand Metrics</h5>
+      <ul>
+        <li><strong>HDS Instagram followers:</strong> Track growth month-on-month</li>
+        <li><strong>Reel reach:</strong> Average reach per reel, tracked weekly</li>
+        <li><strong>Engagement rate:</strong> Likes + comments + shares / followers</li>
+        <li><strong>Saves + shares:</strong> High-intent signals, tracked per post</li>
+        <li><strong>DMs + enquiries:</strong> Inbound from content, tracked monthly</li>
+        <li><strong>Nasser follower growth:</strong> Personal page reactivation progress</li>
+      </ul>
+    </div>
+
+    <div class="metric-box">
+      <h5>Systems & Funnel Metrics</h5>
+      <ul>
+        <li><strong>Quiz completions:</strong> Volume tracked monthly</li>
+        <li><strong>Quiz-to-engaged ratio:</strong> % of quiz completers that move to "Engaged" in pipeline</li>
+        <li><strong>Email open rates:</strong> Welcome sequence and newsletter, tracked per send</li>
+        <li><strong>Email click-through rate:</strong> On calls-to-action</li>
+        <li><strong>Tour booking rate:</strong> % of leads that book a tour</li>
+        <li><strong>Tour-to-membership conversion:</strong> % of tours that convert to members</li>
+        <li><strong>Pipeline velocity:</strong> Days from lead capture to member</li>
+        <li><strong>Lead source attribution:</strong> Which content/channel drives highest-quality leads, tracked monthly</li>
+      </ul>
+    </div>
+
+    <div class="metric-box">
+      <h5>Business Metrics</h5>
+      <ul>
+        <li><strong>Membership sign-ups:</strong> Total new members, tracked monthly</li>
+        <li><strong>Room hire bookings:</strong> Frequency of bookings and revenue generated</li>
+        <li><strong>Dentist LTV (Lifetime Value):</strong> Revenue per acquired member over first 12 months (membership + room hire)</li>
+        <li><strong>Member retention:</strong> Churn rate monitored monthly</li>
+        <li><strong>Referral rate:</strong> % of new members coming from existing members</li>
+        <li><strong>Cost per acquisition (CAC):</strong> Total marketing spend / new members</li>
+        <li><strong>Member satisfaction:</strong> NPS or simple satisfaction survey</li>
+      </ul>
+    </div>
+  </div>
+
+  <h4>Reporting Cadence</h4>
+  <ul>
+    <li><strong>Weekly:</strong> Content performance (reach, engagement, saves/shares). Quick check-in with the Opacity Team.</li>
+    <li><strong>Monthly:</strong> Comprehensive dashboard. All three metric categories. Presented in strategy call with Nasser and Chez. Insights drive next month's strategy.</li>
+  </ul>
+
+</section>
+
+<div class="divider"></div>
+
+<!-- CLOSING -->
+<section>
+  <h3>Summary & Next Steps</h3>
+
+  <p>This strategy document is the master blueprint for HDS marketing. It answers the fundamental questions:</p>
+
+  <ul>
+    <li><strong>What is HDS?</strong> A practice-independence platform (spaces, community, support).</li>
+    <li><strong>Who are we talking to?</strong> Experienced, ambitious dentists seeking autonomy and 100% revenue retention.</li>
+    <li><strong>Why now?</strong> The profession is shifting. Alternatives to traditional models are proving viable.</li>
+    <li><strong>What's our positioning?</strong> "Elite practice independence without capital risk or ownership overhead."</li>
+    <li><strong>How do we reach them?</strong> Content-led strategy across three pillars (founder vision, pain points, social proof). Social media as awareness engine. Email and systems as conversion engine.</li>
+    <li><strong>How do we convert?</strong> Funnel: content → quiz → nurture → tour → conversion → retention.</li>
+    <li><strong>How do we retain?</strong> Community, mentorship, patient acquisition support (cascading from month 3).</li>
+  </ul>
+
+  <p>The strategy guides the monthly content calendar, the systems build, the evolution of messaging, and the long-term expansion of HDS across new locations and member cohorts.</p>
+
+  <div class="callout">
+    <p><strong>This document is not the implementation plan.</strong> It's the strategic foundation. The implementation plan (content calendar, specific reel hooks, video scripts, email sequences, system configurations) flows from this strategy. Monthly strategy calls with Nasser and Chez refine strategy based on data. The phased roadmap and production timeline are documented separately.</p>
+  </div>
+
+</section>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  <p><strong style="color: var(--gold);">CONFIDENTIAL</strong></p>
+  <p>HDS Marketing Strategy - Hire a Dental Surgery</p>
+  <p>Strategic Blueprint for TYD Nexus Engagement | March 2026</p>
+  <p style="margin-top: 16px; font-size: 12px;">Not to be shared externally without prior written consent.</p>
+</div>
+
+<script>
+// Sticky nav active state
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav a');
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(section => {
+    const sectionTop = section.offsetTop - 80;
+    if (scrollY >= sectionTop) current = section.getAttribute('id');
+  });
+  navLinks.forEach(link => {
+    link.classList.remove('active');
+    if (link.getAttribute('href') === '#' + current) link.classList.add('active');
+  });
+});
+</script>
+
+</body>
+</html>
